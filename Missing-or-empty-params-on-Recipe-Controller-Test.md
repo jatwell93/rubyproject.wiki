@@ -31,9 +31,6 @@ ActionController::ParameterMissing: param is missing or the value is empty: reci
 ```
 ---
 ```
---------------------------------------------
-RecipesControllerTest: test_should_get_index
---------------------------------------------
 ------------------------------------------------
 RecipesControllerTest: test_should_create_recipe
 ------------------------------------------------
